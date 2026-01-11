@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Teacher Signup</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="card">
+    <h2>Teacher Signup</h2>
+    <input type="text" id="username" placeholder="Username">
+    <input type="password" id="password" placeholder="Password">
+    <button onclick="signup()">Signup</button>
+</div>
+
+<script>
+function signup() {
+    let user = document.getElementById("username").value;
+    let pass = document.getElementById("password").value;
+
+    localStorage.setItem("adminUser", user);
+    localStorage.setItem("adminPass", pass);
+
+    alert("Signup Successful!");
+    window.location.href = "admin-login.html";
+}
+</script>
+
+</body>
+</html>

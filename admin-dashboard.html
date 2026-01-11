@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="card">
+    <h2>Post Announcement</h2>
+    <textarea id="announcement" placeholder="Write announcement..."></textarea>
+    <button onclick="postAnnouncement()">Post</button>
+</div>
+
+<script>
+function postAnnouncement() {
+    let msg = document.getElementById("announcement").value;
+    localStorage.setItem("announcement", msg);
+    alert("Announcement Posted!");
+}
+</script>
+
+</body>
+</html>
